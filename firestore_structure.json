@@ -1,0 +1,86 @@
+{
+  "users": {
+    "{userId}": {
+      "userId": "uid",
+      "fullName": "Rahul Sharma",
+      "email": "rahul@example.com",
+      "phone": "9876543210",
+      "profileImage": "https://...",
+      "address": "123 Main St",
+      "city": "Mumbai",
+      "state": "MH",
+      "country": "India",
+      "role": "donor",
+      "createdAt": "Timestamp"
+    }
+  },
+  "campaigns": {
+    "{campaignId}": {
+      "id": "campaignId",
+      "title": "Save Hearts",
+      "shortDescription": "Surgery support for children",
+      "fullDescription": "Full story...",
+      "category": "health",
+      "targetAmount": 500000,
+      "raisedAmount": 250000,
+      "donorCount": 120,
+      "startDate": "Timestamp",
+      "endDate": "Timestamp",
+      "coverImage": "https://...",
+      "galleryImages": ["https://..."],
+      "organizerName": "Helping Hands",
+      "organizerContact": "help@example.com",
+      "beneficiaryName": "Aarav",
+      "beneficiaryStory": "Born with ...",
+      "location": "Delhi",
+      "documents": ["https://..."],
+      "status": "active",
+      "featured": true,
+      "urgent": false,
+      "createdAt": "Timestamp",
+      "updatedAt": "Timestamp"
+    }
+  },
+  "donations": {
+    "{donationId}": {
+      "donationId": "donationId",
+      "userId": "uid",
+      "campaignId": "campaignId",
+      "donorName": "Rahul Sharma",
+      "donorEmail": "rahul@example.com",
+      "donorPhone": "9876543210",
+      "amount": 1000,
+      "currency": "INR",
+      "paymentMethod": "razorpay",
+      "paymentStatus": "success",
+      "transactionId": "pay_XXXX",
+      "isAnonymous": false,
+      "donorMessage": "Stay strong!",
+      "receiptNumber": "RCPT-123",
+      "donatedAt": "Timestamp"
+    }
+  },
+  "notifications": {
+    "{userId}": {
+      "items": {
+        "{notificationId}": {
+          "id": "notificationId",
+          "title": "Donation Successful",
+          "body": "Thank you for your support!",
+          "type": "donation",
+          "isRead": false,
+          "createdAt": "Timestamp"
+        }
+      }
+    }
+  },
+  "campaign_updates": {
+    "{updateId}": {
+      "id": "updateId",
+      "campaignId": "campaignId",
+      "title": "Medical milestone",
+      "description": "Funds used for...",
+      "createdAt": "Timestamp"
+    }
+  }
+}
